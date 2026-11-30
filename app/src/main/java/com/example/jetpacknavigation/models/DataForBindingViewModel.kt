@@ -8,6 +8,7 @@ class DataForBindingViewModel: ViewModel() {
     private val _dataForBinding = MutableLiveData<DataForBinding>()
 
     val dataForBinding: LiveData<DataForBinding> = _dataForBinding
+    val emailInput = MutableLiveData("")
 
 
     val connections = arrayListOf(

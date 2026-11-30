@@ -1,6 +1,8 @@
 package com.example.jetpacknavigation.fragments
 
 import android.os.Bundle
+import android.text.Editable
+import android.text.TextWatcher
 import android.util.Patterns
 import android.view.View
 import android.widget.Toast
@@ -15,7 +17,6 @@ import com.example.jetpacknavigation.models.DataForBindingViewModel
 
 class Fragment_Home : Fragment(R.layout.fragment_home) {
     private lateinit var binding: FragmentHomeBinding
-
     lateinit var dataForBindingViewModel : DataForBindingViewModel
 
 
@@ -25,10 +26,13 @@ class Fragment_Home : Fragment(R.layout.fragment_home) {
 
         binding.lifecycleOwner = viewLifecycleOwner
         binding.infoConnexion = dataForBindingViewModel
+
+        binding.editTextEmailAddress.setText(dataForBindingViewModel.emailInput.value.orEmpty())
+
         binding.buttonConnexion.setOnClickListener {
 
             val email = binding.editTextEmailAddress.text.toString().lowercase()
-            val motdepasse = binding.editTextMotDePasse.text.toString()
+            var motdepasse = binding.editTextMotDePasse.text.toString()
 
             when {
                 email.isEmpty() -> {
@@ -62,5 +66,11 @@ class Fragment_Home : Fragment(R.layout.fragment_home) {
 
 
         }
+    }
+
+    override fun onResume() {
+        binding.editTextEmailAddress.setText(dataForBindingViewModel.emailInput.value.orEmpty())
+
+        super.onResume()
     }
 }
