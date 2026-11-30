@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable name="infoConnexion" type="com.example.jetpacknavigation.models.DataForBindingViewModel"/>
+
+    </data>
+    <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".MainActivity">
+
+        <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginEnd="60dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:gravity="center" android:layout_marginTop="150dp" android:layout_marginStart="60dp"
+                android:layout_marginBottom="150dp">
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_Identification"
+                    android:id="@+id/label_Nom"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                    android:visibility="visible"
+                    android:layout_gravity="center|center_horizontal|center_vertical"/>
+
+            <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textEmailAddress"
+                    android:text="@{infoConnexion.dataForBinding.emailAddress}"
+                    android:ems="10"
+                    android:id="@+id/editText_EmailAddress"
+                    android:layout_gravity="center"/>
+
+            <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp">
+
+            </FrameLayout>
+
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_MotDePasse"
+                    android:id="@+id/label_AdresseMail"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"
+                    android:layout_gravity="center|clip_vertical|center_vertical"
+                    android:visibility="visible"/>
+
+            <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPassword"
+                    android:ems="10"
+                    android:id="@+id/editText_MotDePasse"/>
+
+            <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="49dp">
+
+            </FrameLayout>
+
+            <Button
+                    android:text="@string/button_Connexion"
+                    android:layout_width="160dp"
+                    android:layout_height="58dp"
+                    android:id="@+id/button_Connexion"
+                    android:gravity="center|center_horizontal|center_vertical"/>
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

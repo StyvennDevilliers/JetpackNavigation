@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Identification</string>
+    <string name="label_Identification">Identification</string>
+    <string name="label_MotDePasse">Mot de passe</string>
+    <string name="button_Connexion">CONNEXION</string>
+    <string name="button_Retour">RETOUR</string>
+    <string name="mailEmpty">Mail vide</string>
+    <string name="mailNonConforme">Ce n\'est pas une adresse mail conforme</string>
+    <string name="mdpEmpty">Mot de passe vide</string>
+    <string name="identification_Non_Valide">Identifiants incorrects</string>
+    <string name="identification_Valide">Connexion</string>
+    <string name="label_Nom">Nom</string>
+    <string name="label_Adresse_Mail">Adresse Mail</string>
+    <string name="noAcces">accés interdit</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

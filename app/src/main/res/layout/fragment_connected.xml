@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools">
+    <data>
+        <variable name="infoConnexion" type="com.example.jetpacknavigation.models.DataForBindingViewModel"/>
+
+    </data>
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            tools:context=".MainActivity">
+
+        <LinearLayout
+                android:id="@+id/linearLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingBottom="16dp"
+                app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+                android:layout_marginStart="50dp" app:layout_constraintTop_toTopOf="parent"
+                android:layout_marginTop="50dp" android:layout_marginEnd="50dp"
+                app:layout_constraintBottom_toTopOf="@+id/button_Retour">
+
+            <TextView
+                    android:id="@+id/label_Nom"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_Nom"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"/>
+
+            <TextView
+                    android:id="@+id/tv_Nom"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#E0F7FA"
+                    android:gravity="center"
+                    android:minHeight="56dp"
+                    android:padding="12dp"
+                    android:text="@{infoConnexion.dataForBinding.nom}"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"/>
+
+            <Space
+                    android:layout_width="match_parent"
+                    android:layout_height="32dp"/>
+
+            <TextView
+                    android:id="@+id/label_AdresseMail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_Adresse_Mail"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"/>
+
+            <TextView
+                    android:id="@+id/tv_AdresseMail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="#E0F7FA"
+                    android:gravity="center"
+                    android:minHeight="56dp"
+                    android:padding="12dp"
+                    android:text="@{infoConnexion.dataForBinding.emailAddress}"
+                    android:textAppearance="@style/TextAppearance.AppCompat.Large"/>
+        </LinearLayout>
+
+        <Button
+                android:text="@string/button_Retour"
+                android:layout_width="160dp"
+                android:layout_height="58dp"
+                android:id="@+id/button_Retour"
+                android:gravity="center|center_horizontal|center_vertical"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"
+                android:layout_marginBottom="24dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>
