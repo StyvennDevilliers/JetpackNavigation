@@ -8,6 +8,8 @@ class DataForBindingViewModel: ViewModel() {
     private val _dataForBinding = MutableLiveData<DataForBinding>()
 
     val dataForBinding: LiveData<DataForBinding> = _dataForBinding
+
+
     val connections = arrayListOf(
         DataForBinding("mail1@gmail.com", "mail1", "nom1"),
         DataForBinding("mail2@gmail.com", "mail2","nom2"),
@@ -23,8 +25,4 @@ class DataForBindingViewModel: ViewModel() {
         _dataForBinding.value = data
     }
 
-    fun actualDataForBinding(): DataForBinding {
-        return _dataForBinding.value ?: DataForBinding()
-
-    }
 }

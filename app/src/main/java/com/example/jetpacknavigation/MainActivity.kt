@@ -18,6 +18,5 @@ class MainActivity : AppCompatActivity() {
         binding.lifecycleOwner = this@MainActivity
 
 
-
     }
 }

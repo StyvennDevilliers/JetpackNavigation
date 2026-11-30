@@ -17,10 +17,9 @@
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
-                android:layout_marginEnd="60dp"
                 app:layout_constraintBottom_toBottomOf="parent"
-                android:gravity="center" android:layout_marginTop="150dp" android:layout_marginStart="60dp"
-                android:layout_marginBottom="150dp">
+                android:gravity="center"
+                android:layout_marginStart="50dp" android:layout_marginEnd="50dp">
 
             <TextView
                     android:layout_width="wrap_content"
@@ -35,7 +34,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="textEmailAddress"
-                    android:text="@{infoConnexion.dataForBinding.emailAddress}"
+                    android:text="@={infoConnexion.dataForBinding.emailAddress}"
                     android:ems="10"
                     android:id="@+id/editText_EmailAddress"
                     android:layout_gravity="center"/>
